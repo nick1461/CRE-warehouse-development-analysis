@@ -1,0 +1,5 @@
+Metro,lat,lon,Interstate Access,Port Proximity,Labor Availability,Land Cost,E-Commerce Demand,Development Opportunity,Development Attractiveness,Market Growth Trajectory,Composite Score,Recommendation
+Indianapolis,39.7684,-86.1581,75,20,65,85,60,90,8.5,8.0,63.25,HOT
+New Jersey,40.7357,-74.1724,75,100,85,35,95,70,6.0,6.5,76.5,COOL
+NYC,40.7128,-74.006,75,100,90,20,100,50,5.0,4.5,73.25,COOL
+Chicago,41.8781,-87.6298,75,100,88,75,90,75,7.5,7.0,84.85,WARM
